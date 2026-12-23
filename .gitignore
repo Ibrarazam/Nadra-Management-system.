@@ -1,0 +1,27 @@
+# Compiled programs and object files
+*.exe
+*.out
+*.o
+*.obj
+nadra
+
+# Data created while running (never upload citizen records)
+citizens.txt
+citizens.tmp
+
+# IDE and editor files
+.vscode/
+.vs/
+*.cbp
+*.layout
+*.dev
+
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# Operating system files
+.DS_Store
+Thumbs.db
